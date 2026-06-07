@@ -1,0 +1,647 @@
+2026-06-07T11:28:52.733+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 24060 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:28:52.737+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:28:52.802+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-07T11:28:52.802+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-07T11:28:53.453+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:28:53.513+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 3 JPA repository interfaces.
+2026-06-07T11:28:54.155+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:28:54.168+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:28:54.168+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:28:54.207+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1404 ms
+2026-06-07T11:28:54.349+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:28:54.423+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-07T11:28:54.893+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:28:54.939+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-07T11:28:55.343+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@13b31b83
+2026-06-07T11:28:55.346+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-07T11:28:55.402+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:28:55.422+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:28:56.591+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:28:57.208+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:28:57.319+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-07T11:28:57.609+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:28:57.609+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:28:57.672+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:28:58.285+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:28:58.290+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 6.133 seconds (process running for 6.974)
+2026-06-07T11:31:24.496+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2026-06-07T11:31:24.540+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:31:24.939+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:31:24.942+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:31:24.947+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-07T11:31:24.954+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-07T11:31:25.032+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 24060 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:31:25.032+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:31:25.160+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:31:25.174+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 3 JPA repository interfaces.
+2026-06-07T11:31:25.302+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:31:25.302+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:31:25.302+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:31:25.320+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 288 ms
+2026-06-07T11:31:25.354+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:31:25.394+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:31:25.394+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-07T11:31:25.419+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@488b9ac3
+2026-06-07T11:31:25.419+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-07T11:31:25.422+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:31:25.422+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:31:25.492+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:31:25.549+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:31:25.652+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:31:25.652+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:31:25.714+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:31:25.971+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:31:25.971+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 0.969 seconds (process running for 154.663)
+2026-06-07T11:31:25.971+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:31:27.382+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
+2026-06-07T11:31:27.383+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:31:27.514+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:31:27.514+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:31:27.514+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-07T11:31:27.528+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-06-07T11:31:27.596+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 24060 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:31:27.596+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:31:27.722+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:31:27.732+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 3 JPA repository interfaces.
+2026-06-07T11:31:27.832+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:31:27.832+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:31:27.832+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:31:27.848+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 252 ms
+2026-06-07T11:31:27.882+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:31:27.915+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:31:27.915+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-06-07T11:31:27.928+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7efcf50f
+2026-06-07T11:31:27.928+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-06-07T11:31:27.928+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:31:27.928+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:31:28.008+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:31:28.024+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:31:28.146+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:31:28.146+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:31:28.183+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:31:28.422+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:31:28.422+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 0.85 seconds (process running for 157.111)
+2026-06-07T11:31:28.422+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:32:36.409+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2026-06-07T11:32:36.410+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:32:37.211+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:32:37.213+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:32:37.213+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-06-07T11:32:37.213+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-06-07T11:32:37.301+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 24060 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:32:37.301+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:32:37.461+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:32:37.487+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 3 JPA repository interfaces.
+2026-06-07T11:32:37.606+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:32:37.608+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:32:37.608+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:32:37.625+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 324 ms
+2026-06-07T11:32:37.673+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:32:37.697+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:32:37.697+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-06-07T11:32:37.711+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@59464c3a
+2026-06-07T11:32:37.711+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-06-07T11:32:37.711+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:32:37.715+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:32:37.787+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:32:37.813+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:32:37.961+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:32:37.961+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:32:38.008+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:32:38.321+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:32:38.324+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 1.053 seconds (process running for 227.009)
+2026-06-07T11:32:38.325+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:32:39.721+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2026-06-07T11:32:39.725+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:32:39.851+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:32:39.851+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:32:39.856+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-06-07T11:32:39.856+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-06-07T11:32:39.927+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 24060 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:32:39.927+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:32:40.033+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:32:40.041+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 3 JPA repository interfaces.
+2026-06-07T11:32:40.121+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:32:40.121+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:32:40.121+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:32:40.136+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 209 ms
+2026-06-07T11:32:40.181+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:32:40.219+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:32:40.221+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-06-07T11:32:40.231+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a715c34
+2026-06-07T11:32:40.233+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-06-07T11:32:40.233+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:32:40.235+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:32:40.301+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:32:40.321+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:32:40.441+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:32:40.441+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:32:40.483+07:00  WARN 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:32:40.771+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:32:40.776+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 0.865 seconds (process running for 229.465)
+2026-06-07T11:32:40.781+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:32:45.651+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:32:45.771+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:32:45.775+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:32:45.775+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-06-07T11:32:45.775+07:00  INFO 24060 --- [PTIT_CNTT2_IT211_Session20_ex2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-06-07T11:35:47.293+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 18960 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:35:47.299+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:35:47.341+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-07T11:35:47.341+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-07T11:35:48.029+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:35:48.081+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 43 ms. Found 4 JPA repository interfaces.
+2026-06-07T11:35:48.644+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:35:48.655+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:35:48.655+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:35:48.687+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1346 ms
+2026-06-07T11:35:48.804+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:35:48.850+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-07T11:35:49.252+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:35:49.278+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-07T11:35:49.512+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6c350c39
+2026-06-07T11:35:49.514+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-07T11:35:49.559+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:35:49.574+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:35:50.557+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:35:50.617+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:35:50.686+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-07T11:35:50.963+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:35:50.964+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:35:51.011+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:35:51.566+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:35:51.572+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 4.713 seconds (process running for 5.251)
+2026-06-07T11:36:45.910+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-4] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-07T11:36:45.911+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-07T11:36:45.911+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-06-07T11:38:54.220+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-5] r.e.p.security.jwt.JWTProvider           : Sai chữ kí JWT
+2026-06-07T11:38:54.221+07:00 ERROR 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-5] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception
+
+java.lang.RuntimeException: Sai chữ kí JWT
+	at ra.edu.ptit_cntt2_it211_session20_ex2.security.jwt.JWTProvider.validateToken(JWTProvider.java:57) ~[main/:na]
+	at ra.edu.ptit_cntt2_it211_session20_ex2.security.jwt.JWTAuthFilter.doFilterInternal(JWTAuthFilter.java:28) ~[main/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317) ~[spring-security-config-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[na:na]
+Caused by: io.jsonwebtoken.security.SignatureException: JWT signature does not match locally computed signature. JWT validity cannot be asserted and should not be trusted.
+	at io.jsonwebtoken.impl.DefaultJwtParser.verifySignature(DefaultJwtParser.java:340) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:576) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:364) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:94) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:36) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:29) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parseSignedClaims(DefaultJwtParser.java:827) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at ra.edu.ptit_cntt2_it211_session20_ex2.security.jwt.JWTProvider.validateToken(JWTProvider.java:44) ~[main/:na]
+	... 57 common frames omitted
+
+2026-06-07T11:39:27.008+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-8] r.e.p.security.jwt.JWTProvider           : Sai chữ kí JWT
+2026-06-07T11:39:27.008+07:00 ERROR 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-8] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception
+
+java.lang.RuntimeException: Sai chữ kí JWT
+	at ra.edu.ptit_cntt2_it211_session20_ex2.security.jwt.JWTProvider.validateToken(JWTProvider.java:57) ~[main/:na]
+	at ra.edu.ptit_cntt2_it211_session20_ex2.security.jwt.JWTAuthFilter.doFilterInternal(JWTAuthFilter.java:28) ~[main/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195) ~[spring-security-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317) ~[spring-security-config-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[na:na]
+Caused by: io.jsonwebtoken.security.SignatureException: JWT signature does not match locally computed signature. JWT validity cannot be asserted and should not be trusted.
+	at io.jsonwebtoken.impl.DefaultJwtParser.verifySignature(DefaultJwtParser.java:340) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:576) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:364) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:94) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:36) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:29) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parseSignedClaims(DefaultJwtParser.java:827) ~[jjwt-impl-0.13.0.jar:0.13.0]
+	at ra.edu.ptit_cntt2_it211_session20_ex2.security.jwt.JWTProvider.validateToken(JWTProvider.java:44) ~[main/:na]
+	... 57 common frames omitted
+
+2026-06-07T11:55:04.831+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 2 deletions, 0 modifications)
+2026-06-07T11:55:04.849+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:55:05.621+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:55:05.633+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:55:05.640+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-07T11:55:05.655+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-07T11:55:05.993+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 18960 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:55:05.994+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:55:06.252+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:55:06.291+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 39 ms. Found 4 JPA repository interfaces.
+2026-06-07T11:55:06.512+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:55:06.516+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:55:06.516+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:55:06.537+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 536 ms
+2026-06-07T11:55:06.580+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:55:06.615+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:55:06.618+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-07T11:55:06.639+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@66f62e25
+2026-06-07T11:55:06.641+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-07T11:55:06.641+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:55:06.641+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:55:06.710+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:55:06.781+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:55:06.941+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:55:06.941+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:55:06.959+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:55:07.218+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:55:07.218+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 1.391 seconds (process running for 1160.907)
+2026-06-07T11:55:07.229+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:55:08.665+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
+2026-06-07T11:55:08.674+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:55:09.242+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:55:09.254+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:55:09.255+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-07T11:55:09.267+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-06-07T11:55:09.474+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 18960 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:55:09.474+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:55:09.949+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:55:09.992+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 40 ms. Found 4 JPA repository interfaces.
+2026-06-07T11:55:10.276+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:55:10.278+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:55:10.278+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:55:10.329+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 847 ms
+2026-06-07T11:55:10.519+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:55:10.610+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:55:10.613+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-06-07T11:55:10.634+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7fb0c018
+2026-06-07T11:55:10.635+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-06-07T11:55:10.637+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:55:10.639+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:55:10.928+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:55:10.986+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:55:11.345+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:55:11.346+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:55:11.422+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:55:11.981+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:55:11.986+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 2.576 seconds (process running for 1165.67)
+2026-06-07T11:55:11.998+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:57:05.296+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 2 deletions, 0 modifications)
+2026-06-07T11:57:05.298+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:57:05.418+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:57:05.419+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:05.421+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-06-07T11:57:05.423+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-06-07T11:57:05.486+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 18960 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:57:05.486+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:57:05.608+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:57:05.618+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 4 JPA repository interfaces.
+2026-06-07T11:57:05.708+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:57:05.708+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:57:05.708+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:57:05.723+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 235 ms
+2026-06-07T11:57:05.776+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:57:05.800+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:57:05.800+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-06-07T11:57:05.818+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@70e11dfa
+2026-06-07T11:57:05.818+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-06-07T11:57:05.818+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:57:05.818+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:57:05.888+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:57:05.908+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:06.060+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:57:06.060+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:57:06.081+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:57:06.330+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:57:06.333+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 0.87 seconds (process running for 1280.019)
+2026-06-07T11:57:06.338+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:57:07.762+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
+2026-06-07T11:57:07.768+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:57:07.889+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:57:07.898+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:07.898+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-06-07T11:57:07.898+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-06-07T11:57:07.962+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 18960 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:57:07.962+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:57:08.078+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:57:08.088+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 4 JPA repository interfaces.
+2026-06-07T11:57:08.168+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:57:08.168+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:57:08.168+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:57:08.182+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 220 ms
+2026-06-07T11:57:08.214+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:57:08.238+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:57:08.238+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-06-07T11:57:08.247+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@23853d64
+2026-06-07T11:57:08.247+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-06-07T11:57:08.247+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:57:08.247+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:57:08.298+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:57:08.318+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:08.472+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:57:08.472+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:57:08.490+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:57:08.703+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:57:08.703+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 0.765 seconds (process running for 1282.391)
+2026-06-07T11:57:08.710+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:57:12.149+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 2 deletions, 0 modifications)
+2026-06-07T11:57:12.149+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-17] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:57:12.527+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:57:12.530+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-17] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:12.531+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-06-07T11:57:12.540+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-06-07T11:57:12.672+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 18960 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:57:12.672+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:57:13.312+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:57:13.416+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 96 ms. Found 4 JPA repository interfaces.
+2026-06-07T11:57:13.619+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:57:13.621+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:57:13.621+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:57:13.665+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 990 ms
+2026-06-07T11:57:13.731+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:57:13.793+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:57:13.795+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-06-07T11:57:13.825+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7c77f5e3
+2026-06-07T11:57:13.826+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-06-07T11:57:13.828+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:57:13.829+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:57:14.080+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:57:14.118+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:14.245+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'authController' defined in file [D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main\ra\edu\ptit_cntt2_it211_session20_ex2\controller\AuthController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'authServiceImpl' defined in file [D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main\ra\edu\ptit_cntt2_it211_session20_ex2\service\impl\AuthServiceImpl.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'org.springframework.security.authentication.AuthenticationManager' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-06-07T11:57:14.245+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:14.245+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-06-07T11:57:14.299+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2026-06-07T11:57:14.299+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-06-07T11:57:14.309+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-07T11:57:14.370+07:00 ERROR 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in ra.edu.ptit_cntt2_it211_session20_ex2.service.impl.AuthServiceImpl required a bean of type 'org.springframework.security.authentication.AuthenticationManager' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.authentication.AuthenticationManager' in your configuration.
+
+2026-06-07T11:57:16.581+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Starting PtitCntt2It211Session20Ex2Application using Java 17.0.16 with PID 18960 (D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2\build\classes\java\main started by OS in D:\Rikkei\Java\JavaWebService\PTIT_CNTT2_IT211_Session20\PTIT_CNTT2_IT211_Session20_ex2)
+2026-06-07T11:57:16.581+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T11:57:17.011+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T11:57:17.041+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 29 ms. Found 4 JPA repository interfaces.
+2026-06-07T11:57:17.308+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-07T11:57:17.316+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-07T11:57:17.316+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-07T11:57:17.358+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 774 ms
+2026-06-07T11:57:17.441+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-07T11:57:17.538+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T11:57:17.541+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2026-06-07T11:57:17.568+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6e33f70
+2026-06-07T11:57:17.568+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2026-06-07T11:57:17.572+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T11:57:17.573+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_ss20_ex2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: it211_ss20_ex2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-07T11:57:17.718+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-07T11:57:17.750+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:18.113+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-07T11:57:18.115+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-07T11:57:18.188+07:00  WARN 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T11:57:18.772+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-07T11:57:18.776+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .p.PtitCntt2It211Session20Ex2Application : Started PtitCntt2It211Session20Ex2Application in 2.548 seconds (process running for 1292.46)
+2026-06-07T11:57:18.786+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-07T11:57:19.119+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-07T11:57:19.119+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-07T11:57:19.121+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-07T11:57:44.037+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-07T11:57:44.435+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-07T11:57:44.439+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-07T11:57:44.439+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
+2026-06-07T11:57:44.442+07:00  INFO 18960 --- [PTIT_CNTT2_IT211_Session20_ex2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.
